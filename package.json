@@ -1,0 +1,21 @@
+{
+  "name": "computer-academy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "next": "14.2.32",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer-core": "^26.3.0"
+  }
+}
